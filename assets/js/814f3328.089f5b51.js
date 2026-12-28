@@ -1,0 +1,1 @@
+"use strict";(Array.isArray(globalThis.webpackChunkakmalov_com)?globalThis.webpackChunkakmalov_com:globalThis.webpackChunkakmalov_com=[]).push([[7472],{5513(a){a.exports=JSON.parse('{"title":"Recent posts","items":[]}')}}]);

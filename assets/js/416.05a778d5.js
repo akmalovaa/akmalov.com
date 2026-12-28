@@ -1,0 +1,1 @@
+"use strict";(Array.isArray(globalThis.webpackChunkakmalov_com)?globalThis.webpackChunkakmalov_com:globalThis.webpackChunkakmalov_com=[]).push([[416],{416(a,k,l){l.r(k)}}]);
